@@ -64,7 +64,7 @@ FRED_SERIES = {
     # Sentiment
     "UMCSENT":   ("umich_sentiment",     "last"),
     # Additional
-    "DTWEXM":    ("dxy_usd_index",       "last"),   # Major currencies (starts 1973 vs DTWEXBGS 2006)
+    "DTWEXBGS":  ("dxy_usd_index",       "last"),   # Broad goods & services USD index (DTWEXM discontinued Dec 2019)
     "DCOILWTICO": ("wti_crude_oil",      "last"),
 }
 
